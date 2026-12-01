@@ -1,0 +1,737 @@
+/*
+  CSS by Katie (#106445).
+  Code for use by #113386 ONLY.
+*/
+
+/* FONT (From Google Fonts) */
+
+@import url('https://fonts.googleapis.com/css2?family=Ysabeau&display=swap');
+
+/* BACKGROUND */
+
+@media screen and (min-width: 601px){
+body {
+	background: url('https://file.garden/au-hLojajZGsrB7u/LakeKivu.png');
+	background-position: center center;
+	background-attachment: fixed;
+	background-repeat: no-repeat;
+	background-size: cover;
+	font-family: 'Ysabeau', sans-serif;
+	color: #3d4f45;}
+}
+
+/* MOBILE BACKGROUND */
+
+@media screen and (max-width: 600px){
+body {
+	background: linear-gradient(30deg, rgba(146,166,158,1) 0%, rgba(213,219,211,1) 100%);
+        background-attachment: fixed;
+	font-family: 'Ysabeau', sans-serif;
+	color: #3d4f45;}
+}
+
+/* IPAD BACKGROUND */
+
+@media screen and (max-width: 1366px) and (orientation: landscape){
+	background: linear-gradient(30deg, rgba(146,166,158,1) 0%, rgba(213,219,211,1) 100%);
+        background-attachment: fixed;
+	font-family: 'Ysabeau', sans-serif;
+	color: #3d4f45;}
+}
+
+@media screen and (max-width: 1366px) and (orientation: portrait){
+body {
+	background: linear-gradient(30deg, rgba(146,166,158,1) 0%, rgba(213,219,211,1) 100%);
+        background-attachment: fixed;
+	font-family: 'Ysabeau', sans-serif;
+	color: #3d4f45;}
+}
+
+div.center.b {
+	color: #3d4f45 !important;
+}
+
+/* MAIN PANEL */
+
+/* RIGHT SIDE */
+.container.main {
+	background: rgba(212, 215, 210, 0.4);
+	border: none;
+	box-shadow: none;
+	border-radius: 10px
+}
+
+@media screen and (max-width: 600px) { 
+.container.main {
+	background: none !important;}
+}
+
+@media screen and (max-width: 1366px) { 
+.container.main {
+	background: none !important;}
+}
+
+/* LEFT SIDE */
+.col-md-9 {
+	background: none;
+        border-right: none
+}
+
+/* TOPBAR ("Welcome back, ___") */
+
+.topbar {
+	background: rgba(159, 160, 118, 0.6);
+	border: none;
+	border-top: none;
+	color: #3d4f45;
+	border-radius: 10px;
+}
+
+/* NAVBAR (Den/Crossroads/Etc.) */
+
+.navbar {
+	background: rgba(146, 166, 158, 0.6);
+	border-bottom: none;
+	border-radius: 10px;
+}
+
+button.navbar-toggle, button.navbar-toggle:hover {
+	background: rgba(159, 160, 118, 0.6) !important;
+        border: none !important;
+	border-radius: 10px;
+	color: #3d4f45 !important;    
+}
+
+div#bs-example-navbar-collapse-1.navbar-collapse.collapse.in {
+	border: none;
+}
+
+div#bs-example-navbar-collapse-1.navbar-collapse.collapsing {
+	border: none;
+}
+
+.navbar-collapse collapsing {
+	border: none;
+}
+
+/* NAVBAR BUTTON TEXT COLOR */
+
+.navbar li a {
+	color: #3d4f45 !important;
+        font-family: 'Ysabeau', sans-serif;
+        font-size: 19px;
+        border-radius: 10px;
+        transition: border-color .3s ease-in-out, background-color .3s ease-in-out, color .3s ease-in-out
+}
+
+/* NAVBAR BUTTON HOVER */
+
+.navbar li a:hover {
+	background: rgba(143, 157, 129, 0.6) !important;
+	border-bottom: none;
+	color: #e8ece6 !important;
+	border-radius: 10px;
+}
+
+/* BREADCRUMB (Home / Den) */
+
+.breadcrumb {
+	background: rgba(159, 160, 118, 0.6) !important;
+        border: none;
+	border-radius: 10px;
+        color: #3d4f45 !important;
+}
+
+/* BREADCRUMB TEXT */
+
+.breadcrumb .active {
+	color: #3d4f45
+}
+
+/* CSS CREDIT */
+
+.breadcrumb::after {
+        content: "CSS by Katie (#106445)";
+        color: #3d4f45;
+        position: absolute;
+        right: 13%; /* (This may need adjusting) */
+        z-index: 100
+    }
+
+@media only screen and (max-width: 1199px) and (min-width: 992px)  {
+        .breadcrumb::after {
+            right: 20%
+        }
+    }
+
+    @media only screen and (max-width: 991px) and (min-width: 768px)  {
+        .breadcrumb::after {
+            right: 20%
+        }
+    }
+
+    @media only screen and (max-width: 767px) {
+        .breadcrumb::after {
+            right: 22%
+        }
+    }
+
+/* BOOKMARK BUTTON */
+
+input.floatright, input.floatright:hover {
+	background: rgba(190, 196, 188, 0.6) !important;
+        border: none !important;
+	border-radius: 10px;
+	color: #3d4f45 !important;    
+}
+
+/* SWITCH ACCOUNT BUTTON */
+
+button.button, button.button:hover {
+	background: rgba(190, 196, 188, 0.6);
+        border: none !important;
+	border-radius: 10px;
+        text-shadow: none !important;
+	color: #3d4f45 !important
+}
+
+/* ALERTS (ie. "Your lionesses have returned from hunting!") */
+
+.alert,
+.alert-warning,
+.alert-danger {
+	background: rgba(159, 160, 118, 0.6);
+	border: none;
+	color: #3d4f45;
+	border-radius: 10px !important
+}
+
+/* BIGGEST HEADER ("___"'s DEN) */
+
+h1 {
+        color: #3d4f45 !important;
+	font-size: 70px;
+	text-align: center;
+	font-family: 'Ysabeau', sans-serif;
+        margin-top: 20px !important;
+        text-shadow: 1px 1px #BEC4BC
+}
+
+/* MEDIUM HEADER */
+
+h2 {
+	color: #3d4f45;
+	font-size: 32px;
+	text-align: center;
+	font-family: 'Ysabeau', sans-serif;
+}
+
+
+/* SMALL HEADER */
+
+h3 {
+	color: #3d4f45 !important;
+	font-size: 34px !important
+}
+
+/* RIGHT SIDE PANEL HEADER */
+
+.sidebar h3 {
+	color: #3d4f45 !important;
+        text-shadow: 0.5px 0.5px #BEC4BC;
+        font-size: 32px !important;
+        font-family: 'Ysabeau', sans-serif;
+}
+
+/* RIGHT SIDE PANELS */
+.panel {
+	background: rgba(190, 196, 188, 0.6) !important;
+	box-shadow: none !important;
+	border: none !important;
+	color: #3d4f45 !important;
+	border-radius: 10px
+}
+
+/* ENERGY BAR BACKGROUND */
+.progress {
+	background: rgba(152, 158, 150, 0.6);
+	color: #3d4f45 !important;
+	border-radius: 10px !important
+}
+
+/* ENERGY BAR COLOR */
+
+.progress-bar {
+	background: linear-gradient(55deg, rgba(146,166,158,1) 0%, rgba(213,219,211,1) 100%);
+	border: none !important;
+}
+
+/* ENERGY BAR TEXT */
+.progress div {
+	color: #3d4f45 !important;
+        text-shadow: 0.5px 0.5px #e8efe6 !important;
+}
+
+/* CHAT */
+
+.s-chat-message:nth-child(even) {
+	background: rgba(190, 196, 188, 0.6) !important;
+	border: none !important;
+	color: #3d4f45 !important;
+}
+
+.s-chat-message:nth-child(odd) {
+	background: rgba(152, 158, 150, 0.6) !important;
+	border: none !important;
+	color: #3d4f45 !important;
+}
+
+.s-chat-message__pinned {
+	background: rgba(146, 166, 158, 0.6) !important;
+	color: #3d4f45 !important;
+	border: none !important;
+}
+
+.s-chat-message_timestamp {
+	color: #3d4f45 !important;
+}
+
+div#chatMessageContainer {
+	border: none !important;
+}
+
+button#label_currentChannel {
+	border: none !important;
+	background: rgba(143, 157, 129, 0.6) !important;
+	color: #3d4f45 !important;
+}
+
+/* COMMENT BOX */
+
+div#commentBox, div#makeComment, div#commentErrors {
+        border-radius: 10px !important;
+        background: rgba(190, 196, 188, 0.6) !important; 
+	color: #3d4f45 !important;
+        border: none !important;
+}
+
+img.floatleft.commentTag.clear {
+        border-radius: 10px !important;
+        border: none !important;
+}
+
+div.comment:nth-child(even) {
+        background: rgba(138, 143, 136, 0.6) !important; 
+	color: #3d4f45 !important;
+        border-bottom: none !important;
+}
+
+div.comment:nth-child(odd) {
+        background: rgba(152, 158, 150, 0.6) !important; 
+	color: #3d4f45 !important;
+        border-bottom: none !important;
+}
+
+input#comment {
+        background: rgba(152, 158, 150, 0.6) !important; 
+	color: #3d4f45 !important;
+        border: none !important;
+}
+
+input#postComment {
+        background: rgba(152, 158, 150, 0.6) !important; 
+	color: #3d4f45 !important;
+        border: none !important;
+}
+
+div#commentErrors {
+        background: rgba(152, 158, 150, 0.6) !important; 
+	color: #3d4f45 !important;
+        border: none !important;
+}
+
+small.text-muted {
+	color: #3d4f45 !important;
+}
+
+/* LION INFO TABLE (Level, Stats, Territory Count, Etc.) */
+
+
+/* PANEL BACKGROUND COLOR */
+
+.table {
+	background: rgba(190, 196, 188, 0.6);
+	border: none !important;
+	border-collapse: separate;
+        color: #3d4f45 !important;
+	border-radius: 10px
+}
+
+
+/* HEADERS COLOR (King Name + Title, "There are _ lions with mutations in _'s pride.") */
+
+.top,
+.bottom,
+th {
+	background: rgba(146, 166, 158, 0.6) !important;
+	color: #3d4f45 !important;
+	border-radius: 10px;
+}
+
+td.bottom a {
+        text-decoration: none !important
+}
+
+/* Color behind "Level, Stats, Branch, Territory" etc. */
+
+.inner-table .left {
+	background: rgba(143, 157, 129, 0.6) !important;
+        color: #3d4f45;
+	border-radius: 10px
+}
+
+
+/* Color behind the number of all of the things above */
+
+.inner-table .right {
+	background: none;
+	border-radius: 10px !important
+}
+
+td.right {
+	border-radius: 10px !important
+}
+
+/* IGNORE */
+.right_odd {
+	background: none !important
+}
+
+/* Affects the color behind "_ Unsorted", "_ Pregnant Lionesses", "View Pride Overview", and cave/mound names */
+
+.cave-grid {
+	background: rgba(143, 157, 129, 0.6);
+	border: none !important;
+	border-radius: 10px !important;
+}
+
+.mound-grid {
+	background: rgba(143, 157, 129, 0.6);
+	border: none !important;
+        border-radius: 10px !important;
+}
+
+/* FEED ALL, PLAY ALL */
+
+.feature {
+	background: rgba(159, 160, 118, 0.6) !important;
+	color: #3d4f45 !important;
+	border: none !important;
+	border-radius: 10px !important
+}
+
+span.xsmall {
+        font-size: 13px !important;
+}
+
+/* "King Dynasty, Pride Dynasty, Achievements, Showcase" Panels */
+
+.feature,
+div.left {
+	background: rgba(159, 160, 118, 0.6);
+	border: none;
+	border-radius: 10px !important;
+        font-size: 12px;
+}
+
+.feature h3, div.left h3 {
+        font-size: 23px !important;
+        color: #3d4f45 !important;
+}
+
+/* Block of color behind "Territory Description, Player Name, Avatar URL" etc. */
+
+.table .left {
+	background: rgba(152, 158, 150, 0.6);
+        border-radius: 10px
+}
+
+/* Color behind the content of the elements listed above */
+
+input,
+select,
+textarea {
+	background: rgba(152, 158, 150, 0.6) !important;
+	border: none !important;
+	border-radius: 10px !important;
+	color: #3d4f45 !important;
+	box-shadow: none !important;
+	text-shadow: none !important
+}
+
+/* ACCOUNT OPTIONS PANELS  (Friend Requests Toggles, etc.) */
+
+.item-header {
+	background: linear-gradient(55deg, rgba(146,166,158,1) 0%, rgba(213,219,211,1) 100%) !important;
+	color: #3d4f45 !important;
+	border-radius: 10px !important;
+        font-size: 10px;
+}
+
+.item {
+	background: rgba(152, 158, 150, 0.6) !important;
+	border: none !important;
+	border-radius: 10px !important
+}
+
+/* ACCOUNT OPTIONS ON/OFF TOGGLE SWITCH */
+
+div.slider.round /* Background */ {
+	background: #6B795D !important
+}
+
+div.slider.round::before /* Circle Part */ {
+	background: #BEC4BC !important
+}
+
+/* Copyright, Terms of Service, CoC, etc. */
+
+div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
+	color: #e8efe6 !important;
+        text-shadow: 0.5px 0.5px #3d4f45 !important;
+        border: none !important;
+        font-size: 13px;
+}
+
+/* Mobile Divider Begone */
+
+div.clear.visible-xs.visible-sm {
+	border: none !important;
+}
+
+@media screen and (max-width: 600px) { 
+div.center.footer.small.white.visible-xs {
+	display: none !important;
+	visibility: hidden !important;}
+}
+
+@media screen and (max-width: 1366px) { 
+div.container.footer.center.white.visible-lg.visible-md.visible-sm, div.container.footer.center.white.visible-lg.visible-md.visible-sm a {
+	display: none !important;
+	visibility: hidden !important;}
+}
+
+/* LINK COLOR */
+
+a:link,
+a:visited {
+	color: #597665 !important;
+        transition: color .3s ease-in-out, box-shadow .3s ease-in-out;
+}
+
+/* LINK HOVER COLOR */
+
+a:hover {
+	color: #d7dcd5 !important;
+}
+
+/* BOX CONTAINER */
+
+.boxcontainer {
+	background: none;
+	height: auto;
+	padding: 0px;
+	justify-content: center;
+	display: flex;
+}
+
+/* BOXES */
+
+.Box1 {
+	float: left;
+	background: rgba(190, 196, 188, 0.6);
+	color: #3d4f45;
+	padding: 15px;
+	padding-top: 0px;
+	border: none;
+	border-radius: 10px;
+        margin: 10px;
+	float: left;
+	height: 70px;
+	width: 580px;
+	overflow: auto;
+	transition: 3s
+}
+
+.Box1:hover {
+        width: 580px;
+        height: 250px;
+}
+
+.Box1::-webkit-scrollbar {
+	background: none;
+	width: 0px;
+	height: 0px;
+}
+
+.Box1::-webkit-scrollbar-track {
+	background: none;
+}
+
+.Box1::-webkit-scrollbar-thumb {
+	background: none;
+}
+
+.Box2 {
+	float: left;
+	background: rgba(190, 196, 188, 0.6);
+	color: #3d4f45;
+	padding: 15px;
+	padding-top: 0px;
+	border: none;
+	border-radius: 10px;
+        margin: 10px;
+	float: left;
+	height: 200px;
+	width: 280px;
+	overflow: auto;
+	transition: 1s
+}
+
+.Box3 {
+	float: left;
+	background: rgba(190, 196, 188, 0.6);
+	color: #3d4f45;
+	padding: 15px;
+	padding-top: 0px;
+	border: none;
+	border-radius: 10px;
+        margin: 10px;
+	float: left;
+	height: 200px;
+	width: 280px;
+	overflow: auto;
+	transition: 1s
+}
+
+/* SCROLL BAR */
+
+/* WIDTH */
+
+::-webkit-scrollbar {
+	width: 8px
+}
+
+
+/* BACKGROUND */
+
+::-webkit-scrollbar-track {
+	background: #BEC4BC
+}
+
+/* "THUMB" */
+
+::-webkit-scrollbar-thumb {
+	background: #6B795D;
+	border-radius: 10px
+}
+
+.Box1::-webkit-scrollbar-track, .Box2::-webkit-scrollbar-track {
+	border-radius: 10px !important;
+}
+
+
+/* LION AND USER AVATAR OPACITY */
+
+div#lion_image {
+	opacity: 1
+}
+
+table#player img {
+	opacity: 1
+}
+
+
+/* CIRCULAR LION AND USER AVATAR */
+
+div#lion_image {
+	border-radius: 10px !important;
+	overflow: hidden;
+	margin-top: 15px; /* May need adjusting */
+	margin-left: 10px /* May need adjusting */
+}
+
+table#player img {
+	border-radius: 10px !important;
+	overflow: hidden
+}
+
+
+/* LIODEN LOGO REPLACER */
+
+div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
+	content: url('https://file.garden/au-hLojajZGsrB7u/recolor260.png');
+}
+
+/* CAVES */
+
+div.cave-grid>img {
+	content: url('https://file.garden/au-hLojajZGsrB7u/appauburnf.png')!important;
+	width: 100%;
+	height: auto;
+}
+
+a[href$="34316"]>div.cave-grid>img {
+	content: url('https://static.lioden.com/images/dynamic/backgrounds/Bloukrans_River.png')!important;
+	width: 100%;
+	height: auto;
+}
+
+a[href$="36750"]>div.cave-grid>img {
+	content: url('https://static.lioden.com/images/dynamic/backgrounds/microburstflood.png')!important;
+	width: 100%;
+	height: auto;
+}
+
+a[href$="163791"]>div.cave-grid>img {
+	content: url('https://static.lioden.com/images/dynamic/backgrounds/tornadobg.png')!important;
+	width: 100%;
+	height: auto;
+}
+
+a[href$="lionoverview.php?id=113386"]>div.cave-grid>img {
+	content: url('https://file.garden/au-hLojajZGsrB7u/rottinglog.png')!important;
+	width: 100%;
+	height: auto;
+}
+
+a[href$="unsorted.php?id=113386"]>div.cave-grid>img {
+	content: url('https://file.garden/au-hLojajZGsrB7u/imphepho.png')!important;
+	width: 100%;
+	height: auto;
+}
+
+.mound-grid img {
+	background: url("https://file.garden/au-hLojajZGsrB7u/umganu.png");
+	width: 0;
+	height: 0;
+	padding-top: 80px;
+	padding-right: 130px;
+        border-radius: 10px !important;
+}
+
+@media only screen and (max-width: 767px) {
+        .container.main .hidden-xs {
+            display: block !important;
+        }
+}
+
+@media only screen and (max-width: 991px) and (min-width: 768px) {
+	display: block !important;
+}
+
+@media only screen and (min-width: 1200px) {
+		div.quote {
+			width: 790px;
+		}
+	}
