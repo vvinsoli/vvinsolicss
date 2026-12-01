@@ -678,7 +678,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 
 div.cave-grid>img {
 	content: url('https://file.garden/au-hLojajZGsrB7u/aufbase.png')!important;
-	width: 100%;
+	width: 100px;
 	height: auto;
 }
 
@@ -702,13 +702,13 @@ a[href$="212146"]>div.cave-grid>img {
 
 a[href$="lionoverview.php?id=116421"]>div.cave-grid>img {
 	content: url('https://file.garden/au-hLojajZGsrB7u/feather-swan.png')!important;
-	width: 100%;
+	width: 100px;
 	height: auto;
 }
 
 a[href$="unsorted.php?id=116421"]>div.cave-grid>img {
 	content: url('https://file.garden/au-hLojajZGsrB7u/storkfeather.png')!important;
-	width: 100%;
+	width: 100px;
 	height: auto;
 }
 
