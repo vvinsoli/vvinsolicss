@@ -677,7 +677,7 @@ div.container.main>div:nth-child(1)>nav>div.navbar-header>a>img {
 
 div.cave-grid>img {
 	content: url('https://file.garden/au-hLojajZGsrB7u/appauburnf.png')!important;
-	width: 100%;
+	width: 100px;
 	height: auto;
 }
 
@@ -701,13 +701,13 @@ a[href$="163791"]>div.cave-grid>img {
 
 a[href$="lionoverview.php?id=113386"]>div.cave-grid>img {
 	content: url('https://file.garden/au-hLojajZGsrB7u/rottinglog.png')!important;
-	width: 100%;
+	width: 100px;
 	height: auto;
 }
 
 a[href$="unsorted.php?id=113386"]>div.cave-grid>img {
 	content: url('https://file.garden/au-hLojajZGsrB7u/imphepho.png')!important;
-	width: 100%;
+	width: 100px;
 	height: auto;
 }
 
