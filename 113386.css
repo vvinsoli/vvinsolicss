@@ -735,8 +735,3 @@ a[href$="unsorted.php?id=113386"]>div.cave-grid>img {
 			width: 790px;
 		}
 	}
-@media screen and (max-width: 1366px) {
-    body {
-        background-attachment: scroll !important;
-    }
-}
