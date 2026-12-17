@@ -735,3 +735,10 @@ a[href$="unsorted.php?id=113386"]>div.cave-grid>img {
 			width: 790px;
 		}
 	}
+/* mobile background - fixed image stretching code by tawnycollar #251887 */
+@media screen and (max-width: 768px){
+body {
+background: linear-gradient(30deg, rgba(146,166,158,1) 0%, rgba(213,219,211,1) 100%) no-repeat center center fixed;-webkit-background-size: cover;-moz-background-size: cover;-o-background-size: cover;background-size: cover;}
+html:not(.nolayout) body:after {content:"";position:fixed; top:0;height:160vh;left:0;right:0;z-index:-1; 
+background: linear-gradient(30deg, rgba(146,166,158,1) 0%, rgba(213,219,211,1) 100%) center center;
+-webkit-background-size: cover;-moz-background-size: cover;-o-background-size: cover;background-size: cover;}}
